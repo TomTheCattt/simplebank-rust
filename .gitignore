@@ -28,4 +28,7 @@ docker-compose.override.yml
 coverage/
 *.profraw
 *.profdata
-learning_roadmap/
+
+# Learning roadmap - personal notes only (keep progress tracker tracked)
+learning_roadmap/phase*/notes.md
+learning_roadmap/phase*/DELIVERABLE_CHECKLIST.md
